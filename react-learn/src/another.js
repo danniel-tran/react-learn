@@ -1,0 +1,1 @@
+import wallpaper from './images/pexels-maxime-francis.jpg'

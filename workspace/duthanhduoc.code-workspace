@@ -1,0 +1,18 @@
+{
+	"folders": [
+		// {
+		// 	"path": ".."
+		// },
+		{
+			"path": "../workspace"
+		},
+		// {
+		// 	"path": "../react-learn"
+		// },
+		{
+			"path": "../todolist"
+		},
+		
+	],
+	"settings": {}
+}
